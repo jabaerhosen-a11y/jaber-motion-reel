@@ -33,7 +33,7 @@ function Home() {
   const { data: settings } = useSuspenseQuery(settingsQuery);
   const [showreelPlaying, setShowreelPlaying] = useState(false);
   const reel = selectShowreel(projects, settings?.showreel_url);
-  return <><Header /><main ref={mainRef}>
+  return <><Header settings={settings} /><main ref={mainRef}>
     <RippleLayer id="home" className="portfolio-hero relative isolate overflow-hidden pt-16">
       <img src={hero} alt="Jaber Nafiz" fetchPriority="high" className="hero-portrait absolute right-0 top-16 h-[calc(100%-4rem)] object-cover object-top" />
       <div className="hero-shade pointer-events-none absolute inset-0" />

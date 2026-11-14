@@ -1,15 +1,16 @@
 import { useState } from "react";
 import { Menu, X, ArrowUpRight, ArrowUp, Instagram, Facebook, Linkedin, BriefcaseBusiness, Globe, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import type { Settings } from "@/lib/portfolio";
+import { WHATSAPP_URL, type Settings } from "@/lib/portfolio";
 
 const NAV = ["Home", "Work", "Services", "About", "Contact"];
-export function Header() {
+export function Header({ settings }: { settings?: Settings | null }) {
   const [open, setOpen] = useState(false);
+  const whatsapp = settings?.whatsapp;
   return <header className="fixed inset-x-0 top-0 z-50 border-b border-border/60 bg-background/85 backdrop-blur-xl"><div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5">
     <a href="#home" className="font-display text-lg font-bold">JABER<span className="text-primary">.</span>NAFIZ</a>
     <nav className="hidden gap-1 md:flex" aria-label="Main navigation">{NAV.map((n) => <Button key={n} asChild variant="ghost"><a href={`#${n.toLowerCase()}`}>{n}</a></Button>)}</nav>
-    <Button asChild className="hidden md:inline-flex"><a href="#contact">Hire me<ArrowUpRight /></a></Button>
+    <Button asChild className="hidden md:inline-flex"><a href={whatsapp ? WHATSAPP_URL(whatsapp) : "#contact"} target={whatsapp ? "_blank" : undefined} rel={whatsapp ? "noreferrer" : undefined}>Hire me<ArrowUpRight /></a></Button>
     <Button variant="ghost" size="icon" aria-label={open ? "Close menu" : "Open menu"} aria-expanded={open} className="md:hidden" onClick={() => setOpen(!open)}>{open ? <X /> : <Menu />}</Button>
   </div>{open && <nav className="flex flex-col border-t border-border bg-background px-5 py-4 md:hidden" aria-label="Mobile navigation">{NAV.map((n) => <Button key={n} asChild variant="ghost" className="justify-start"><a href={`#${n.toLowerCase()}`} onClick={() => setOpen(false)}>{n}</a></Button>)}</nav>}</header>;
 }
