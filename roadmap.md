@@ -1,4 +1,6 @@
 # Tasks
+- [x] Remove Lung Cancer from the portfolio and rename the remaining new reel to Dr video edit; verify first position.
+- [x] Add supplied Drive folder videos first in Reels & vertical stories and verify playback.
 - [x] Fix reported SEO copy and metadata issues; verify a router-derived sitemap.
 - [x] Add Google's verification tag and a public sitemap.
 - [ ] Publish with approval, verify ownership, and submit the sitemap. Blocked on publication approval.
