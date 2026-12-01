@@ -37,6 +37,7 @@ export type Database = {
           updated_at: string
           video_url: string
         }
+        ComputedFields: never
         Insert: {
           approach?: string
           category: string
@@ -95,6 +96,7 @@ export type Database = {
           sort_order: number
           visible: boolean
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           cta_label?: string
@@ -140,11 +142,12 @@ export type Database = {
           seo_title: string
           showreel_thumbnail: string | null
           showreel_url: string | null
-          socials: Json
+          socials: NonNullable<Json>
           title: string
           updated_at: string
           whatsapp: string
         }
+        ComputedFields: never
         Insert: {
           about_photo?: string | null
           about_text?: string
@@ -165,7 +168,7 @@ export type Database = {
           seo_title?: string
           showreel_thumbnail?: string | null
           showreel_url?: string | null
-          socials?: Json
+          socials?: NonNullable<Json>
           title?: string
           updated_at?: string
           whatsapp?: string
@@ -190,7 +193,7 @@ export type Database = {
           seo_title?: string
           showreel_thumbnail?: string | null
           showreel_url?: string | null
-          socials?: Json
+          socials?: NonNullable<Json>
           title?: string
           updated_at?: string
           whatsapp?: string
@@ -209,6 +212,7 @@ export type Database = {
           photo_url: string
           project_ref: string
         }
+        ComputedFields: never
         Insert: {
           approved?: boolean
           client_name: string
@@ -239,6 +243,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
