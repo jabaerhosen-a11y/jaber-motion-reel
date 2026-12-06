@@ -19,5 +19,5 @@
 - [x] Make service slides continuous with hover pause and glow.
 - [x] Correct About portrait without changing other sections.
 - [x] Verify requested updates on desktop and phone.
-- [ ] Restore the homepage hero's previous minimal appearance by removing the latest cursor-animation additions.
-- [ ] Diagnose and fix portfolio videos whose thumbnails do not load; verify the affected entries.
+- [ ] Restore the previous minimal hero by removing the latest cursor-following effects and floating video cards.
+- [ ] Replace the two broken Drive thumbnails with hosted thumbnails and verify all portfolio images.
